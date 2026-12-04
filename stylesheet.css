@@ -223,18 +223,6 @@ h2 {
 .bio-text p:last-child { margin-bottom: 0; }
 .bio-text a { font-weight: 500; }
 
-.bio-recruit {
-  margin-top: 12px;
-  padding: 10px 14px;
-  background: var(--purple-glow);
-  border-left: 3px solid var(--purple);
-  border-radius: 4px;
-  font-size: 13px;
-  color: var(--text);
-}
-.bio-recruit strong { color: #c92b2b; font-weight: 600; }
-html[data-theme="dark"] .bio-recruit strong { color: #ff6b6b; }
-
 /* research tags */
 .research-tags {
   margin-top: 16px;
